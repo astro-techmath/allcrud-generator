@@ -47,10 +47,10 @@
              back with -Dgpg.skip=false only in release.yml's real `mvn deploy` step. Confirmed as a
              real CI failure (gpg: no default secret key), not assumed. -->
         <gpg.skip>true</gpg.skip>
-        <maven.plugin.api.version>3.10.0</maven.plugin.api.version>
+        <maven.plugin.api.version>3.10.2</maven.plugin.api.version>
         <maven.plugin.annotations.version>3.16.0</maven.plugin.annotations.version>
         <maven.plugin.plugin.version>3.16.0</maven.plugin.plugin.version>
-        <maven.core.version>3.10.0</maven.core.version>
+        <maven.core.version>3.10.2</maven.core.version>
         <!-- Latest stable on Maven Central / maven.apache.org/plugins (not the 4.x beta line). -->
         <maven.source.plugin.version>3.4.0</maven.source.plugin.version>
         <maven.javadoc.plugin.version>3.12.0</maven.javadoc.plugin.version>
@@ -96,7 +96,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-enforcer-plugin</artifactId>
-                <version>3.6.3</version>
+                <version>3.7.0</version>
                 <executions>
                     <execution>
                         <id>require-signing-on-deploy</id>
